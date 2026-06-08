@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Appointment Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<h2>Book Appointment</h2>
+
+<form onsubmit="bookAppointment();return false;">
+
+<input type="text"
+id="name"
+placeholder="Patient Name"
+required>
+
+<br><br>
+
+<input type="date"
+id="date"
+required>
+
+<br><br>
+
+<select id="doctor">
+
+<option>Dr. Amit Sharma</option>
+<option>Dr. Priya Patel</option>
+<option>Dr. Rahul Joshi</option>
+
+</select>
+
+<br><br>
+
+<button type="submit">
+Book Appointment
+</button>
+
+</form>
+
+<p id="message"></p>
+<p id="message"></p>
+
+<a href="index.html">Back to Home</a>
+<script src="script.js"></script>
+</body>
+</html>
